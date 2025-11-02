@@ -4,8 +4,13 @@
 
 #pragma once
 
-namespace my {
+namespace my
+{
 
-class c1 {};
+class c1
+{
+};
+
+// template <typename T>
 
 } // namespace my
